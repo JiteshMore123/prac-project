@@ -1,1 +1,1 @@
-hello 
+Practical for DevOps.
